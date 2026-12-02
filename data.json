@@ -1,6 +1,268 @@
 {
  "days": [
   {
+   "date": "2026-07-20",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.5,
+     "asOf": "20 ก.ค. 69 (สัปดาห์ 30)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-07-27",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.5,
+     "asOf": "27 ก.ค. 69 (สัปดาห์ 31)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.5,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-08-03",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.7,
+     "asOf": "3 ส.ค. 69 (สัปดาห์ 32)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.5,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-08-10",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.7,
+     "asOf": "10 ส.ค. 69 (สัปดาห์ 33)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.7,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-08-17",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.5,
+     "asOf": "17 ส.ค. 69 (สัปดาห์ 34)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.7,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-08-24",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 9.9,
+     "asOf": "24 ส.ค. 69 (สัปดาห์ 35)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.5,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-08-31",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 9.3,
+     "asOf": "31 ส.ค. 69 (สัปดาห์ 36)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 9.9,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-09-07",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 8.9,
+     "asOf": "7 ก.ย. 69 (สัปดาห์ 37)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 9.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-09-14",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 8.9,
+     "asOf": "14 ก.ย. 69 (สัปดาห์ 38)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 8.9,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-09-21",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 8.9,
+     "asOf": "21 ก.ย. 69 (สัปดาห์ 39)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 8.9,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
+   "date": "2026-09-28",
+   "backfill": true,
+   "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
+   "procurementNote": "",
+   "items": [
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 9.8,
+     "asOf": "28 ก.ย. 69 (สัปดาห์ 40)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 8.9,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
+    }
+   ],
+   "news": [],
+   "alerts": [],
+   "harvest": []
+  },
+  {
    "date": "2026-10-01",
    "backfill": true,
    "headline": "ข้อมูลย้อนหลังเฉพาะราคา (เติมภายหลังจากแหล่งที่อ้างอิงไว้ในแต่ละรายการ) วันนี้ไม่มีข่าว บทสรุป และการเฝ้าระวังโรค",
@@ -259,6 +521,19 @@
      "asOf": "5 ต.ค. 69 (คำนวณ: USD/THB ÷ USD/CNY)",
      "source": "คำนวณจาก CurrencyBeacon และ Pound Sterling Live",
      "url": "https://www.poundsterlinglive.com/history/USD-CNY-2026/10"
+    },
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 9.8,
+     "asOf": "5 ต.ค. 69 (สัปดาห์ 41)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 9.8,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     }
    ],
    "news": [],
@@ -546,6 +821,19 @@
      "asOf": "12 ต.ค. 69 (คำนวณ: USD/THB ÷ USD/CNY)",
      "source": "คำนวณจาก CurrencyBeacon และ Pound Sterling Live",
      "url": "https://www.poundsterlinglive.com/history/USD-CNY-2026/10"
+    },
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.1,
+     "asOf": "12 ต.ค. 69 (สัปดาห์ 42)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 9.8,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     }
    ],
    "news": [],
@@ -766,6 +1054,19 @@
      "asOf": "19 ต.ค. 69 (คำนวณ: USD/THB ÷ USD/CNY)",
      "source": "คำนวณจาก CurrencyBeacon และ Pound Sterling Live",
      "url": "https://www.poundsterlinglive.com/history/USD-CNY-2026/10"
+    },
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.4,
+     "asOf": "19 ต.ค. 69 (สัปดาห์ 43)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     }
    ],
    "news": [],
@@ -1087,6 +1388,19 @@
      "asOf": "26 ต.ค. 69 (เปิดตลาด)",
      "source": "ฐานเศรษฐกิจ (สมาคมค้าทองคำ)",
      "url": "https://www.thansettakij.com/finance/672229"
+    },
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.4,
+     "asOf": "26 ต.ค. 69 (สัปดาห์ 44)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.4,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     }
    ],
    "news": [],
@@ -1386,6 +1700,19 @@
      "asOf": "2 พ.ย. 69 (ปิดตลาด)",
      "source": "กรุงเทพธุรกิจ (สมาคมค้าทองคำ)",
      "url": "https://www.bangkokbiznews.com/news/news-update/1258951"
+    },
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 10.6,
+     "asOf": "2 พ.ย. 69 (สัปดาห์ 45)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.4,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     }
    ],
    "news": [],
@@ -1507,6 +1834,19 @@
      "asOf": "9 พ.ย. 69 (อัตรากลางตลาด รายวัน)",
      "source": "CurrencyBeacon",
      "url": "https://currencybeacon.com/rates/USD/THB"
+    },
+    {
+     "id": "rice_bran",
+     "group": "feed",
+     "name": "รำขาว / รำละเอียด",
+     "unit": "บาท/กก.",
+     "side": "buy",
+     "value": 11.1,
+     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 10.6,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     }
    ],
    "news": [],
@@ -5483,14 +5823,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -6380,14 +6720,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -7267,14 +7607,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -8213,14 +8553,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -9145,14 +9485,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -10094,14 +10434,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -11053,14 +11393,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.3,
+     "asOf": "16 พ.ย. 69 (สัปดาห์ 47)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.1,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -11998,14 +12338,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -12902,14 +13242,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -13834,14 +14174,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -14784,14 +15124,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -15732,14 +16072,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -16673,14 +17013,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -17609,14 +17949,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.2,
+     "asOf": "23 พ.ย. 69 (สัปดาห์ 48)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.3,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -18571,14 +18911,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.0,
+     "asOf": "30 พ.ย. 69 (สัปดาห์ 49)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.2,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -19541,14 +19881,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.0,
+     "asOf": "30 พ.ย. 69 (สัปดาห์ 49)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.2,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
@@ -20503,14 +20843,14 @@
      "id": "rice_bran",
      "group": "feed",
      "name": "รำขาว / รำละเอียด",
-     "value": 11.1,
      "unit": "บาท/กก.",
-     "prev": 10.6,
-     "prevLabel": "เทียบสัปดาห์ก่อน",
-     "asOf": "9 พ.ย. 69 (สัปดาห์ 46)",
      "side": "buy",
-     "source": "CPF ราคาวัตถุดิบ",
-     "url": "https://www.cpffeed.com/price-update/"
+     "value": 11.0,
+     "asOf": "30 พ.ย. 69 (สัปดาห์ 49)",
+     "source": "CPF ราคาวัตถุดิบ (ตารางย้อนหลังบนเว็บไซต์ CPF)",
+     "url": "https://www.cpffeed.com/price-update/",
+     "prev": 11.2,
+     "prevLabel": "เทียบสัปดาห์ก่อน"
     },
     {
      "id": "rice_bran_ext",
